@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fruit Catcher - Arcade Edition</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header class="header">
+            <div class="logo">🍎 FRUIT CATCHER</div>
+            <div class="edition">PRO ARCADE EDITION</div>
+        </header>
+
+        <div class="student-info">
+            <span>STUDENT: TANISH CHOUHAN</span>
+            <span>ROLL NO: 0818CS241336</span>
+        </div>
+
+        <div class="score-board">
+
+            <div class="stat">
+                <small>SCORE</small>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat">
+                <small>LIVES</small>
+                <strong id="lives">❤️❤️❤️</strong>
+            </div>
+
+            <div class="stat">
+                <small>BEST SCORE</small>
+                <strong id="best">0</strong>
+            </div>
+
+        </div>
+
+        <div class="game-area" id="gameArea">
+
+            <!-- Start Screen -->
+            <div class="overlay" id="startScreen">
+
+                <div class="overlay-content">
+
+                    <div class="big-icon">🍓</div>
+
+                    <h1>FRUIT CATCHER</h1>
+
+                    <p class="subtitle">
+                        Catch Fruits. Avoid Bombs. Beat Your High Score!
+                    </p>
+
+                    <label for="difficulty">SELECT DIFFICULTY</label>
+
+                    <select id="difficulty">
+                        <option value="easy">EASY</option>
+                        <option value="medium" selected>MEDIUM</option>
+                        <option value="hard">HARD</option>
+                    </select>
+
+                    <button class="main-btn" id="startBtn">
+                        ▶ START GAME
+                    </button>
+
+                    <div class="player-info">
+                        TANISH CHOUHAN | 0818CS241336
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Basket -->
+            <div class="basket" id="basket">🧺</div>
+
+            <!-- Pause Screen -->
+            <div class="overlay hidden" id="pauseScreen">
+
+                <div class="overlay-content">
+
+                    <div class="big-icon">⏸️</div>
+
+                    <h1>GAME PAUSED</h1>
+
+                    <p>Take a break, player!</p>
+
+                    <button class="main-btn" id="resumeBtn">
+                        ▶ RESUME
+                    </button>
+
+                    <button class="secondary-btn" id="restartPauseBtn">
+                        ↻ RESTART
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Game Over Screen -->
+            <div class="overlay hidden" id="gameOver">
+
+                <div class="overlay-content">
+
+                    <div class="big-icon">💥</div>
+
+                    <h1>GAME OVER</h1>
+
+                    <p class="subtitle">Great effort, player!</p>
+
+                    <div class="final-score">
+                        YOUR SCORE:
+                        <strong id="finalScore">0</strong>
+                    </div>
+
+                    <button class="main-btn" id="restartBtn">
+                        ↻ PLAY AGAIN
+                    </button>
+
+                    <button class="secondary-btn" id="homeBtn">
+                        HOME
+                    </button>
+
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Game Controls -->
+        <div class="controls">
+
+            <button id="pauseBtn">⏸ PAUSE</button>
+
+            <button id="soundBtn">🔊 SOUND ON</button>
+
+        </div>
+
+        <!-- Mobile Controls -->
+        <div class="mobile-controls">
+
+            <button id="leftBtn">⬅ LEFT</button>
+
+            <button id="rightBtn">RIGHT ➡</button>
+
+        </div>
+
+        <div class="instructions">
+
+            <h3>HOW TO PLAY</h3>
+
+            <p>⬅️ ➡️ Move your basket</p>
+            <p>🍎 Catch fruits = +10 Points</p>
+            <p>💣 Catch bombs = Lose 1 Life</p>
+            <p>🏆 Beat your highest score!</p>
+
+        </div>
+
+        <footer>
+            DEVELOPED BY TANISH CHOUHAN
+            <br>
+            B.TECH CSE | FRUIT CATCHER GAME
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
